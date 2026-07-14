@@ -1,0 +1,84 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f3f2f0;
+    color: #5c5952;
+    padding: 32px;
+    margin: 32px auto;
+    max-width: 980px;
+}
+
+body, .recipe-list-item, .recipe-image, .sub-heading {
+    border: 3px solid #485d53;
+}
+
+.title {
+    padding: 32px;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: #485d53;
+    color: #f3f2f0;
+    font-weight: 500;
+    letter-spacing: 5px;
+}
+
+.recipe-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.recipe-list-item, .recipe-name, .sub-heading {
+    text-transform: uppercase;
+}
+
+.recipe-list-item {
+    margin: 64px 20px 64px 0;
+    padding: 32px 24px;
+    text-align: center;
+    letter-spacing: 2px;
+    list-style-type: none;
+    box-shadow: 20px 20px 1px #485d53;
+}
+
+a {
+    color: #485d53;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.home-ref {
+    font-weight: 500;
+}
+
+.recipe-image {
+    box-shadow: 20px 20px 1px #485d53;
+    margin: 32px auto 64px auto;
+    display: block;
+}
+
+.sub-heading {
+    margin: 32px 0 16px 0;
+    padding: 32px;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.description {
+    padding: 0 32px;
+    line-height: 24px;
+    margin-bottom: 8px;
+}
+
+.ingredients, .steps {
+    margin: 0 48px 0 48px;
+}
+
+li {
+    margin: 12px 0 12px 0;
+}
